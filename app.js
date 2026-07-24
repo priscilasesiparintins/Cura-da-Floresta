@@ -22,7 +22,7 @@ const plants = [
     origin: "Relato do Pajé Aruã, margem do Rio Verde",
     confidence: 92,
     variant: "andiroba",
-    image: "assets/andiroba.jpg",
+    image: "andiroba.jpg",
     uses: "óleo tradicional para massagens, cuidado da pele e proteção contra insetos.",
     care: "coletar sementes caídas, sem derrubar frutos verdes, e armazenar longe de umidade.",
     history: "a árvore é lembrada como guardiã das trilhas, usada em noites de pesca e viagens pelo rio."
@@ -34,7 +34,7 @@ const plants = [
     origin: "Memória oral da Pajé Yara, casa de cura comunitária",
     confidence: 88,
     variant: "copaiba",
-    image: "assets/copaiba02.jpg",
+    image: "copaiba02.jpg",
     uses: "resina usada em pequenas quantidades para cuidados externos e preparo orientado por anciãos.",
     care: "retirar a resina com manejo controlado e deixar a árvore descansar por muitos ciclos de lua.",
     history: "é conhecida como árvore de conselho, procurada antes de longas caminhadas na mata."
@@ -46,7 +46,7 @@ const plants = [
     origin: "Registro de Dona Celina e Pajé Tainã, roça medicinal",
     confidence: 84,
     variant: "jambu",
-    image: "assets/jambu.webp",
+    image: "jambu.webp",
     uses: "folhas usadas na alimentação e em saberes locais ligados à sensação de dormência na boca.",
     care: "cultivar em canteiros úmidos, colher folhas novas e lavar bem antes do preparo.",
     history: "aparece em festas, caldos e conversas de quintal, conectando cura, alimento e alegria."
@@ -58,7 +58,7 @@ const plants = [
     origin: "Relato do Pajé Aruã com autorização do conselho comunitário",
     confidence: 81,
     variant: "unha",
-    image: "assets/unha-de-gato.jpg",
+    image: "unha-de-gato.jpg",
     uses: "casca e cipó são citados em banhos e preparos tradicionais acompanhados por orientação local.",
     care: "não arrancar a raiz; retirar pequenos trechos do cipó e preservar a planta-mãe.",
     history: "recebe esse nome pelos espinhos curvos e pela força atribuída aos caminhos de subida."
@@ -70,7 +70,7 @@ const plants = [
     origin: "Relato da Pajé Yara durante oficina de plantas do quintal",
     confidence: 79,
     variant: "pirarucu",
-    image: "assets/pirarucu-caa.jpeg",
+    image: "pirarucu-caa.jpeg",
     uses: "folhas frescas aparecem em compressas e práticas de cuidado ensinadas em família.",
     care: "plantar por mudas, evitar sol forte no começo e não usar folhas manchadas.",
     history: "é chamada de planta que pega vida fácil, porque brota de pequenas partes da folha."
