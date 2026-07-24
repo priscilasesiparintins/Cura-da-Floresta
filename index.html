@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#123f2c">
+    <title>Cura da Floresta</title>
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="app-header">
+      <div class="brand-mark">
+        <img src="assets/cura-da-floresta-logo.jpeg" alt="Logo Cura da Floresta">
+      </div>
+      <div>
+        <p class="eyebrow">IA + Voz do Ancião Indígena</p>
+        <h1>Cura da Floresta</h1>
+        <p class="subtitle">Conhecimento de plantas com origem comunitária e uso offline.</p>
+      </div>
+      <button class="icon-button" id="contrastToggle" type="button" aria-pressed="false" title="Alternar alto contraste">
+        <span aria-hidden="true">◐</span>
+        <span class="sr-only">Alternar alto contraste</span>
+      </button>
+    </header>
+
+    <nav class="tabs" aria-label="Navegação principal">
+      <button class="tab is-active" type="button" data-tab="identificar">Identificar</button>
+      <button class="tab" type="button" data-tab="biblioteca">Biblioteca</button>
+      <button class="tab" type="button" data-tab="comunidades">Comunidades</button>
+      <button class="tab" type="button" data-tab="vozes">Vozes</button>
+    </nav>
+
+    <main id="conteudo">
+      <section class="panel is-active" id="identificar" tabindex="-1">
+        <div class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">Funciona na floresta</p>
+            <h2>Fotografe uma planta e escute a memória da comunidade.</h2>
+            <p>O protótipo identifica a imagem localmente, mostra três plantas parecidas e abre a voz do ancião indígena ao tocar na imagem escolhida.</p>
+          </div>
+          <div class="forest-scene" aria-hidden="true">
+            <span class="leaf leaf-one"></span>
+            <span class="leaf leaf-two"></span>
+            <span class="leaf leaf-three"></span>
+            <span class="river-line"></span>
+          </div>
+        </div>
+
+        <section class="scanner">
+          <div class="capture-panel">
+            <label class="photo-drop" for="plantPhoto">
+              <input id="plantPhoto" type="file" accept="image/*" capture="environment">
+              <span class="camera-icon" aria-hidden="true">▣</span>
+              <strong>Tirar foto ou escolher imagem</strong>
+              <small>A análise acontece no aparelho, sem depender de internet.</small>
+            </label>
+            <div class="preview" id="preview" aria-live="polite">
+              <span>Nenhuma foto selecionada</span>
+            </div>
+          </div>
+
+          <div class="analysis-panel" aria-live="polite">
+            <div class="section-head">
+              <p class="eyebrow">Resultado da IA</p>
+              <h2>3 plantas parecidas</h2>
+              <p>Toque na imagem para ouvir o ancião indígena explicar uso, cuidado e história.</p>
+            </div>
+            <div class="plant-results" id="plantResults"></div>
+          </div>
+        </section>
+      </section>
+
+      <section class="panel" id="biblioteca" tabindex="-1">
+        <div class="section-head">
+          <p class="eyebrow">Acervo offline</p>
+          <h2>Plantas registradas</h2>
+          <p>As informações ficam salvas no app com nome da planta, comunidade e origem do relato.</p>
+        </div>
+        <div class="library-grid" id="libraryGrid"></div>
+      </section>
+
+      <section class="panel" id="comunidades" tabindex="-1">
+        <div class="section-head">
+          <p class="eyebrow">Origem respeitada</p>
+          <h2>Comunidades guardiãs</h2>
+          <p>Cada conhecimento aparece com sua autoria comunitária para fortalecer memória, cuidado e consentimento.</p>
+        </div>
+        <div class="community-list">
+          <article>
+            <strong>Comunidade São Miguel do Rio Verde</strong>
+            <span>Relatos de uso cotidiano, cultivo sombreado e preparo seguro.</span>
+          </article>
+          <article>
+            <strong>Aldeia Arapium do Igarapé Claro</strong>
+            <span>Histórias sobre coleta respeitosa, cantos de plantio e proteção das mudas.</span>
+          </article>
+          <article>
+            <strong>Comunidade Terra Firme do Uaicurapá</strong>
+            <span>Registro de nomes locais, formas de identificação e cuidados com crianças.</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel" id="vozes" tabindex="-1">
+        <div class="section-head">
+          <p class="eyebrow">Banco de Voz Masculino</p>
+          <h2>Somente vozes masculinas</h2>
+          <p>Escolha um perfil masculino com fala grave, pausada e respeitosa para narrar os saberes das plantas.</p>
+        </div>
+        <div class="voice-bank" id="voiceBank"></div>
+        <div class="device-voices">
+          <h3>Vozes masculinas disponíveis neste aparelho</h3>
+          <p>O app mostra aqui somente vozes em português identificadas como masculinas pelo navegador ou Android.</p>
+          <div id="deviceVoices" class="device-voice-list" aria-live="polite"></div>
+        </div>
+      </section>
+    </main>
+
+    <aside class="audio-dock" id="audioDock" aria-live="polite" hidden>
+      <div>
+        <strong id="audioTitle">Voz do Ancião Indígena</strong>
+        <p id="audioText"></p>
+      </div>
+      <button class="secondary-action" id="stopAudio" type="button">Parar áudio</button>
+    </aside>
+
+    <script src="app.js"></script>
+    <script>
+      if ("serviceWorker" in navigator) {
+        navigator.serviceWorker.register("sw.js").catch(function () {});
+      }
+    </script>
+  </body>
+</html>

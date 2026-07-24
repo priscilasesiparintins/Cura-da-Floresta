@@ -1,0 +1,10 @@
+{
+  "name": "Cura da Floresta",
+  "short_name": "Cura Floresta",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#f8fbf5",
+  "theme_color": "#123f2c",
+  "lang": "pt-BR",
+  "description": "Aplicativo offline que une IA, foto de plantas e voz do pajé com origem comunitária."
+}
